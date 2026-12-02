@@ -22,7 +22,7 @@ if $AWS lambda get-function --function-name $F >/dev/null 2>&1; then
   $AWS lambda wait function-updated --function-name $F
 else
   ROLE=$($AWS iam get-role --role-name sawdust-tickets-role --query Role.Arn --output text)
-  $AWS lambda create-function --function-name $F --runtime nodejs22.x --handler index.handler --role "$ROLE" \
+  $AWS lambda create-function --function-name $F --runtime nodejs24.x --handler index.handler --role "$ROLE" \
     --zip-file fileb://api.zip --timeout 20 --memory-size 256 --environment "$ENV" >/dev/null
   $AWS lambda wait function-active --function-name $F
   $AWS lambda create-function-url-config --function-name $F --auth-type NONE \
