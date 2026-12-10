@@ -1,6 +1,6 @@
 {
   "name": "sawdust-cinema",
-  "version": "1.5.3",
+  "version": "1.5.6",
   "private": true,
   "scripts": {
     "update-version": "node src/assets/javascript/version.js",
@@ -43,7 +43,6 @@
     "eslint-plugin-node": "^11.1.0",
     "eslint-plugin-promise": "^5.1.0",
     "eslint-plugin-vue": "^8.0.3",
-    "nodemon": "^3.1.14",
     "sass": "^1.32.7",
     "vite": "5.4.21",
     "vitest": "^4"
@@ -88,6 +87,8 @@
     "not ie 11"
   ],
   "resolutions": {
-    "cross-spawn": "^7.1.0"
+    "cross-spawn": "^7.1.0",
+    "websocket-driver": "^0.8.3",
+    "protobufjs": "^7.6.6"
   }
 }
