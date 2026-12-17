@@ -1,6 +1,6 @@
 {
   "name": "sawdust-cinema",
-  "version": "1.5.11",
+  "version": "1.5.14",
   "private": true,
   "scripts": {
     "update-version": "node src/assets/javascript/version.js",
