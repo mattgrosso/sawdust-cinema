@@ -1,6 +1,6 @@
 {
   "name": "sawdust-cinema",
-  "version": "1.5.9",
+  "version": "1.5.11",
   "private": true,
   "scripts": {
     "update-version": "node src/assets/javascript/version.js",
@@ -44,7 +44,7 @@
     "eslint-plugin-promise": "^5.1.0",
     "eslint-plugin-vue": "^8.0.3",
     "sass": "^1.32.7",
-    "vite": "5.4.21",
+    "vite": "6.4.6",
     "vitest": "^4"
   },
   "eslintConfig": {
