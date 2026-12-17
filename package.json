@@ -1,6 +1,6 @@
 {
   "name": "sawdust-cinema",
-  "version": "1.5.6",
+  "version": "1.5.9",
   "private": true,
   "scripts": {
     "update-version": "node src/assets/javascript/version.js",
@@ -89,6 +89,7 @@
   "resolutions": {
     "cross-spawn": "^7.1.0",
     "websocket-driver": "^0.8.3",
-    "protobufjs": "^7.6.6"
+    "protobufjs": "^7.6.6",
+    "vitest/vite": "^8.3.7"
   }
 }
